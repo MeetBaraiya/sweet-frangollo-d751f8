@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Battlebuzz Certificates | VGEC</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🏸</text></svg>">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="page">
+        <header class="hero" id="top">
+            <nav class="mini-nav">
+                <div class="brand">Battlebuzz</div>
+                <div class="nav-links">
+                    <a href="#events">Events</a>
+                    <a href="#team">Team</a>
+                    <a href="#download">Download</a>
+                </div>
+            </nav>
+
+            <div class="hero-inner">
+                <p class="eyebrow">CSE (Data Science) and Computer Engineering presents</p>
+                <h1>Battlebuzz</h1>
+                <p class="hero-subtitle">Certificate Download Portal 2026</p>
+                <div class="badge-row">
+                    <span class="badge">Certificates Live</span>
+                    <span class="badge badge-muted">VGEC, Ahmedabad</span>
+                </div>
+                <div class="hero-actions">
+                    <a class="btn primary" href="#events">Players</a>
+                    <a class="btn ghost" href="#team">Organizers</a>
+                </div>
+            </div>
+        </header>
+
+        <section class="events" id="events">
+            <div class="section-head">
+                <p class="section-kicker">Game Time!</p>
+                <h2>Player Certificates</h2>
+                <p class="section-sub">Choose your sport to download.</p>
+            </div>
+
+            <div class="event-grid">
+                <article class="event-card">
+                    <div class="event-media" style="--img: url('https://static.vecteezy.com/system/resources/thumbnails/072/504/732/small/badminton-game-ready-to-serve-shuttlecock-with-racket-on-court-photo.jpg');"></div>
+                    <div class="event-body">
+                        <p class="event-tag">Solo / Duo</p>
+                        <h3>Badminton</h3>
+                        <p class="event-desc">Smash it. Bring racquets.</p>
+                        <button class="btn small" onclick="openModal('badminton')">Download Certificate</button>
+                    </div>
+                </article>
+
+                <article class="event-card">
+                    <div class="event-media" style="--img: url('https://images.unsplash.com/photo-1531415074968-036ba1b575da?auto=format&fit=crop&q=80&w=800');"></div>
+                    <div class="event-body">
+                        <p class="event-tag">Team (11)</p>
+                        <h3>Cricket</h3>
+                        <p class="event-desc">Howzat. All eyes on the crease.</p>
+                        <button class="btn small" onclick="openModal('cricket')">Download Certificate</button>
+                    </div>
+                </article>
+
+                <article class="event-card">
+                    <div class="event-media" style="--img: url('https://images.unsplash.com/photo-1529699211952-734e80c4d42b?auto=format&fit=crop&q=80&w=800');"></div>
+                    <div class="event-body">
+                        <p class="event-tag">Solo</p>
+                        <h3>Chess</h3>
+                        <p class="event-desc">Big brain energy only.</p>
+                        <button class="btn small" onclick="openModal('chess')">Download Certificate</button>
+                    </div>
+                </article>
+
+                <article class="event-card">
+                    <div class="event-media" style="--img: url('https://media.istockphoto.com/id/1169738885/photo/athlete-woman-preparing-and-runs-hurdles-for-track-and-field.jpg?s=612x612&w=0&k=20&c=UlRMJZ7J5NGHpeYnyOr5VNhWgdgFTDzGGF7GRC8Maw0=');"></div>
+                    <div class="event-body">
+                        <p class="event-tag">Solo</p>
+                        <h3>Race (100M)</h3>
+                        <p class="event-desc">Run fast. Very fast.</p>
+                        <button class="btn small" onclick="openModal('race')">Download Certificate</button>
+                    </div>
+                </article>
+
+                <article class="event-card">
+                    <div class="event-media" style="--img: url('https://t4.ftcdn.net/jpg/03/04/60/19/360_F_304601962_RkROHk9D5r6EDdVLO2NCh9zirmiVcyAu.jpg');"></div>
+                    <div class="event-body">
+                        <p class="event-tag">Team (4)</p>
+                        <h3>Relay</h3>
+                        <p class="event-desc">Hold the baton. Hold the line.</p>
+                        <button class="btn small" onclick="openModal('relay')">Download Certificate</button>
+                    </div>
+                </article>
+
+                <article class="event-card">
+                    <div class="event-media" style="--img: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrG2E5rCYGfK3WxEVf_E10XGc5ZkLZBEBTM3VjVNGy&s');"></div>
+                    <div class="event-body">
+                        <p class="event-tag">Duo</p>
+                        <h3>Carrom</h3>
+                        <p class="event-desc">Strike and pocket.</p>
+                        <button class="btn small" onclick="openModal('carrom')">Download Certificate</button>
+                    </div>
+                </article>
+
+                <article class="event-card">
+                    <div class="event-media" style="--img: url('https://images.unsplash.com/photo-1612872087720-bb876e2e67d1?auto=format&fit=crop&q=80&w=800');"></div>
+                    <div class="event-body">
+                        <p class="event-tag">Team (6)</p>
+                        <h3>Volleyball</h3>
+                        <p class="event-desc">Spike like you mean it.</p>
+                        <button class="btn small" onclick="openModal('volleyball')">Download Certificate</button>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="events" id="team" style="background-color: #fff;">
+            <div class="section-head">
+                <p class="section-kicker" style="color: #002147;">The Backbone</p>
+                <h2 style="color: #002147;">Organizing Team</h2>
+                <p class="section-sub">Certificates for our heroes off the field.</p>
+            </div>
+
+            <div class="event-grid">
+                <article class="event-card">
+                    <div class="event-media" style="--img: url('https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&q=80&w=800');"></div>
+                    <div class="event-body">
+                        <p class="event-tag" style="color: #e1a900;">★ Leadership</p>
+                        <h3>Coordinators</h3>
+                        <p class="event-desc">Planning, Management & Execution.</p>
+                        <button class="btn small" onclick="openModal('coordinator')">Download Certificate</button>
+                    </div>
+                </article>
+
+                <article class="event-card">
+                    <div class="event-media" style="--img: url('https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&q=80&w=800');"></div>
+                    <div class="event-body">
+                        <p class="event-tag" style="color: #28a745;">♥ Support</p>
+                        <h3>Volunteers</h3>
+                        <p class="event-desc">Ground support and logistics.</p>
+                        <button class="btn small" onclick="openModal('volunteer')">Download Certificate</button>
+                    </div>
+                </article>
+
+                <article class="event-card">
+                    <div class="event-media" style="--img: url('https://images.unsplash.com/photo-1593341646782-e0b495cffd32?auto=format&fit=crop&q=80&w=800');"></div>
+                    <div class="event-body">
+                        <p class="event-tag" style="color: #dc3545;">⚠ Officials</p>
+                        <h3>Referee / Officials</h3>
+                        <p class="event-desc">Fair play, rules, and judgments.</p>
+                        <button class="btn small" onclick="openModal('referee')">Download Certificate</button>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </div>
+
+    <div id="downloadModal" class="modal" aria-hidden="true">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <h2 id="modalTitle" style="color: #1b1b20; margin-top: 0; font-family: 'Orbitron', sans-serif; font-size: 1.8rem;">
+                Download
+            </h2>
+            <p style="color: var(--text-muted); font-size: 0.9rem;">Enter your Enrollment Number below</p>
+            
+            <input type="text" id="enrollment" placeholder="e.g. 240170107001">
+            <button class="btn primary" onclick="downloadCert()">Get Certificate</button>
+            
+            <div id="msg"></div>
+        </div>
+    </div>
+
+    <footer id="download">
+        <p>© 2026 Battlebuzz | Vishwakarma Government Engineering College</p>
+    </footer>
+
+    <script>
+        let currentGame = '';
+        const gameLabels = {
+            badminton: 'Badminton',
+            cricket: 'Cricket',
+            chess: 'Chess',
+            race: 'Race (100M)',
+            relay: 'Relay',
+            carrom: 'Carrom',
+            volleyball: 'Volleyball',
+            coordinator: 'Coordinator',
+            volunteer: 'Volunteer',
+            referee: 'Referee'
+        };
+
+        function openModal(game) {
+            currentGame = game;
+            const title = gameLabels[game] || 'Certificate';
+            document.getElementById('modalTitle').innerText = title + " Certificate";
+            document.getElementById('downloadModal').style.display = 'flex';
+            document.getElementById('downloadModal').setAttribute('aria-hidden', 'false');
+            document.getElementById('msg').innerHTML = '';
+            document.getElementById('enrollment').value = '';
+            document.getElementById('enrollment').focus();
+        }
+
+        function closeModal() {
+            document.getElementById('downloadModal').style.display = 'none';
+            document.getElementById('downloadModal').setAttribute('aria-hidden', 'true');
+        }
+
+        function downloadCert() {
+            const enroll = document.getElementById('enrollment').value.trim();
+            const msg = document.getElementById('msg');
+
+            if (!currentGame) {
+                msg.innerHTML = "<span class='error'>⚠️ Select an event first</span>";
+                return;
+            }
+            
+            if (enroll.length < 10) {
+                msg.innerHTML = "<span class='error'>⚠️ Invalid Enrollment Number</span>";
+                return;
+            }
+
+            // Folder structure logic
+            const folderName = "certificates-" + currentGame;
+            const fileName = enroll + ".pdf";
+            const filePath = folderName + "/" + fileName;
+
+            // Trigger Download
+            const link = document.createElement('a');
+            link.href = filePath;
+            link.download = fileName;
+            document.body.appendChild(link);
+            link.click();
+            document.body.removeChild(link);
+
+            msg.innerHTML = "<span class='success'>🔍 Accessing Archives...</span>";
+        }
+        
+        // Close modal on outside click
+        window.onclick = function(event) {
+            if (event.target == document.getElementById('downloadModal')) {
+                closeModal();
+            }
+        }
+    </script>
+
+</body>
+</html>
